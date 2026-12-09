@@ -59,14 +59,14 @@ Build · Experiment · Learn
 
 The project is focused on learning and experimenting with:
 
-- Ethereum smart contracts
-- ERC-20 tokens
-- Web3 development
-- Wallet integration
-- Blockchain explorers
-- Tokenomics
-- DApp development
-- Open-source software development
+- [ ] Ethereum smart contracts
+- [ ] ERC-20 tokens
+- [ ] Web3 development
+- [ ] Wallet integration
+- [ ] Blockchain explorers
+- [ ] Tokenomics
+- [ ] DApp development
+- [ ] Open-source software development
 
 </td>
 <td width="50%" valign="top">
@@ -100,31 +100,31 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 
 ### Core
 
-- ERC-20 token implementation
-- Fixed initial supply of **100,000,000 NXR**
-- Ethereum Sepolia deployment
-- Verified smart contract
-- Open-source repository
+- [ ] ERC-20 token implementation
+- [x] Fixed initial supply of **100,000,000 NXR**
+- [x] Ethereum Sepolia deployment
+- [ ] Verified smart contract
+- [ ] Open-source repository
 
 </td>
 <td width="33%" valign="top">
 
 ### Product
 
-- Nexora landing page
-- Tokenomics documentation
-- Contract information
-- Web3 integration roadmap
+- [ ] Nexora landing page
+- [ ] Tokenomics documentation
+- [ ] Contract information
+- [ ] Web3 integration roadmap
 
 </td>
 <td width="33%" valign="top">
 
 ### Engineering
 
-- Developer-focused architecture
-- Open-source software development
-- Blockchain explorer integration
-- DApp development direction
+- [ ] Developer-focused architecture
+- [ ] Open-source software development
+- [ ] Blockchain explorer integration
+- [ ] DApp development direction
 
 </td>
 </tr>
@@ -159,11 +159,14 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 
 <table>
 <tr>
+<th align="center">01 · FOUNDATION<br><sub>COMPLETED</sub></th>
+<th align="center">02 · WEB3<br><sub>CURRENT</sub></th>
+<th align="center">03 · DEVELOPER<br><sub>PLANNED</sub></th>
+<th align="center">04 · ECOSYSTEM<br><sub>PLANNED</sub></th>
+<th align="center">05 · FUTURE<br><sub>RESEARCH</sub></th>
+</tr>
+<tr>
 <td width="20%" valign="top">
-
-### 01 · FOUNDATION
-
-**COMPLETED**
 
 - [x] Nexora branding
 - [x] NXR ERC-20 token
@@ -181,16 +184,12 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 </td>
 <td width="20%" valign="top">
 
-### 02 · WEB3
-
-**CURRENT**
-
-- [x] Landing page
-- [x] Contract information
-- [x] Tokenomics interface
-- [x] FAQ
-- [x] Contract address copy
-- [x] GitHub links
+- [ ] Landing page
+- [ ] Contract information
+- [ ] Tokenomics interface
+- [ ] FAQ
+- [ ] Contract address copy
+- [ ] GitHub links
 - [ ] Connect Wallet
 - [ ] MetaMask integration
 - [ ] Sepolia network detection
@@ -201,10 +200,6 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 
 </td>
 <td width="20%" valign="top">
-
-### 03 · DEVELOPER
-
-**PLANNED**
 
 - [ ] Smart-contract test suite
 - [ ] Local development environment
@@ -219,10 +214,6 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 </td>
 <td width="20%" valign="top">
 
-### 04 · ECOSYSTEM
-
-**PLANNED**
-
 - [ ] Nexora Web3 dashboard
 - [ ] NXR holder interface
 - [ ] Transaction history
@@ -234,10 +225,6 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 
 </td>
 <td width="20%" valign="top">
-
-### 05 · FUTURE
-
-**RESEARCH**
 
 - [ ] Governance experiments
 - [ ] Advanced smart-contract modules
@@ -323,13 +310,13 @@ Security is an important part of the Nexora development process.
 
 The project aims to:
 
-- Keep the smart contract simple and auditable
-- Use established OpenZeppelin implementations
-- Avoid unnecessary privileged functionality
-- Test contracts on Sepolia before considering further deployment
-- Verify deployed contracts on blockchain explorers
-- Document contract changes
-- Perform security reviews before any potential future mainnet deployment
+- [ ] Keep the smart contract simple and auditable
+- [ ] Use established OpenZeppelin implementations
+- [ ] Avoid unnecessary privileged functionality
+- [ ] Test contracts on Sepolia before considering further deployment
+- [ ] Verify deployed contracts on blockchain explorers
+- [ ] Document contract changes
+- [ ] Perform security reviews before any potential future mainnet deployment
 
 > Nexora has **not** been independently audited. Do not treat the project as production-ready financial software.
 
@@ -345,15 +332,15 @@ Create a private security report through the repository's available GitHub secur
 
 Documentation will cover:
 
-- Smart-contract architecture
-- ERC-20 implementation
-- Tokenomics
-- Deployment
-- Contract verification
-- Web3 integration
-- Wallet integration
-- Developer setup
-- Security considerations
+- [ ] Smart-contract architecture
+- [ ] ERC-20 implementation
+- [ ] Tokenomics
+- [ ] Deployment
+- [x] Contract verification
+- [ ] Web3 integration
+- [ ] Wallet integration
+- [ ] Developer setup
+- [ ] Security considerations
 
 Documentation will expand as the project develops.
 
@@ -382,11 +369,11 @@ Project releases will be used to document major Nexora milestones.
 
 Future releases may include:
 
-- Contract versions
-- Website versions
-- Web3 dashboard releases
-- Developer tooling
-- Experimental modules
+- [ ] Contract versions
+- [ ] Website versions
+- [ ] Web3 dashboard releases
+- [ ] Developer tooling
+- [ ] Experimental modules
 
 ---
 
@@ -414,10 +401,10 @@ Do not send real funds to the Sepolia contract.
 
 ## Links
 
-- **Repository:** [Nexora on GitHub](https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project)
-- **Website:** GitHub Pages
-- **Network:** Ethereum Sepolia
-- **Contract:** `0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D`
+- [ ] **Repository:** [Nexora on GitHub](https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project)
+- [ ] **Website:** GitHub Pages
+- [ ] **Network:** Ethereum Sepolia
+- [ ] **Contract:** `0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D`
 
 <div align="center">
 
