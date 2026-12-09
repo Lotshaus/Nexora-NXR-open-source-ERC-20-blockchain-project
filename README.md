@@ -190,9 +190,9 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 - [x] Tokenomics interface
 - [x] FAQ
 - [x] Contract address copy
-- [x] GitHub integration
-- [x] Connect Wallet
-- [x] MetaMask integration
+- [x] GitHub links
+- [ ] Connect Wallet
+- [ ] MetaMask integration
 - [ ] Sepolia network detection
 - [ ] Live NXR balance
 - [ ] Wallet address display
@@ -309,6 +309,8 @@ Nexora-NXR-open-source-ERC-20-blockchain-project/
 ├── script.js
 ├── nexora.svg
 ├── favicon.svg
+├── SECURITY.md
+├── CONTRIBUTING.md
 ├── README.md
 └── LICENSE
 ```
