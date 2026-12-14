@@ -1,14 +1,20 @@
 const contractAddress =
     "0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D";
 
-function copyContract(button) {
-    navigator.clipboard.writeText(contractAddress);
+async function copyContract(button) {
+    // Keep the first label so fast repeat clicks never store "Copied!" as the original.
+    button.dataset.label ??= button.textContent;
 
-    const originalText = button.textContent;
-    button.textContent = "Copied!";
+    try {
+        await navigator.clipboard.writeText(contractAddress);
+        button.textContent = "Copied!";
+    } catch {
+        button.textContent = "Copy failed";
+    }
 
-    setTimeout(() => {
-        button.textContent = originalText;
+    clearTimeout(button.resetTimer);
+    button.resetTimer = setTimeout(() => {
+        button.textContent = button.dataset.label;
     }, 1500);
 }
 
