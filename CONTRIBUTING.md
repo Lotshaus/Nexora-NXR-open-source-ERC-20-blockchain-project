@@ -10,7 +10,7 @@ Nexora is an open-source experimental Ethereum project focused on learning, deve
 2. Clone your fork.
 3. Create a new branch for your changes.
 4. Make your changes.
-5. Test your changes.
+5. Test your changes. For contract changes, run `npm test` and make sure it passes.
 6. Commit your changes.
 7. Open a Pull Request.
 

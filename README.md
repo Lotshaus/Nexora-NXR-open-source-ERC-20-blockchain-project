@@ -92,7 +92,10 @@ The source in [`contracts/Nexora.sol`](./contracts/Nexora.sol) builds on OpenZep
 | ERC-20 standard | anyone | `transfer`, `approve`, `transferFrom`, `balanceOf`, … |
 
 > [!NOTE]
-> Because burning lowers the total supply, the owner can mint again up to `MAX_SUPPLY`. The verified source on Blockscout is the reference for the deployed address.
+> Because burning lowers the total supply, the owner can mint again up to `MAX_SUPPLY`. The owner can remove this power for good with `renounceOwnership()`.
+
+> [!IMPORTANT]
+> The address above runs the **first version** of the contract: a plain OpenZeppelin `ERC20` with a fixed 100,000,000 NXR supply and no `mint`, `burn` or owner. The current source in this repository has not been deployed yet. The verified source on Blockscout is the reference for the deployed address.
 
 ---
 
@@ -128,7 +131,7 @@ Reserve     █████                                                5%
 |:--|:--|:--|
 | **01 · Foundation** | Token, branding, deployment, docs | Done |
 | **02 · Web3** | Website, wallet and live contract data | In progress |
-| **03 · Developer** | Tests, CI, developer docs | Planned |
+| **03 · Developer** | Tests, CI, developer docs | In progress |
 | **04 · Ecosystem** | Dashboard, analytics, tools | Planned |
 | **05 · Future** | Governance, L2, security review | Research |
 
@@ -164,12 +167,13 @@ Reserve     █████                                                5%
 </details>
 
 <details>
-<summary><b>03 · Developer</b> — planned</summary>
+<summary><b>03 · Developer</b> — in progress</summary>
 
-- [ ] Smart-contract test suite
-- [ ] Local development environment
-- [ ] GitHub Actions CI with automated tests
-- [ ] Deployment documentation
+- [x] Smart-contract test suite
+- [x] Local development environment
+- [x] GitHub Actions CI with automated tests
+- [x] Deployment documentation
+- [ ] Deploy the current contract version to Sepolia
 - [ ] Contract interaction examples
 - [ ] Developer and Web3 integration guide
 - [ ] Versioned contract releases
@@ -207,7 +211,8 @@ Reserve     █████                                                5%
 ## Development
 
 <p>
-  <img src="https://img.shields.io/badge/Solidity-^0.8.20-8f6cff?style=flat-square&logo=solidity&logoColor=white&labelColor=171225" alt="Solidity ^0.8.20">
+  <img src="https://img.shields.io/badge/Solidity-0.8.34-8f6cff?style=flat-square&logo=solidity&logoColor=white&labelColor=171225" alt="Solidity 0.8.34">
+  <img src="https://img.shields.io/badge/Hardhat-3-8f6cff?style=flat-square&labelColor=171225" alt="Hardhat 3">
   <img src="https://img.shields.io/badge/OpenZeppelin-ERC20%20%2B%20Ownable-8f6cff?style=flat-square&labelColor=171225" alt="OpenZeppelin">
   <img src="https://img.shields.io/badge/JavaScript-vanilla-8f6cff?style=flat-square&logo=javascript&logoColor=white&labelColor=171225" alt="JavaScript">
   <img src="https://img.shields.io/badge/GitHub%20Pages-hosted-8f6cff?style=flat-square&logo=github&logoColor=white&labelColor=171225" alt="GitHub Pages">
@@ -225,11 +230,52 @@ npx serve .
 
 Then open the printed local address.
 
+### Build and test the contract
+
+Requires Node.js 22.10 or newer. The project uses [Hardhat 3](https://hardhat.org) with Mocha and ethers.js.
+
+```bash
+npm install
+npm run compile   # build with solc 0.8.34, optimizer off
+npm test          # run the contract test suite
+```
+
+CI runs the same tests on every push and pull request.
+
+### Deploy to Sepolia
+
+Store the secrets in Hardhat's encrypted keystore, never in the repository:
+
+```bash
+npx hardhat keystore set SEPOLIA_RPC_URL       # e.g. an Alchemy or Infura Sepolia URL
+npx hardhat keystore set SEPOLIA_PRIVATE_KEY   # a test-only wallet with Sepolia ETH
+npx hardhat keystore set ETHERSCAN_API_KEY     # for source verification
+```
+
+Then deploy and verify with Hardhat Ignition:
+
+```bash
+npm run deploy:local     # dry run on the in-process Hardhat network
+npm run deploy:sepolia   # deploy to Sepolia and verify on Etherscan
+```
+
+Ignition saves the deployed address in `ignition/deployments/chain-11155111/`. A new deployment gets a **new address**: update `README.md`, `index.html` and `script.js` to point to it.
+
+> [!WARNING]
+> Use a wallet that holds only test funds. Never put a key that controls real assets into this project.
+
 ### Project structure
 
 ```text
 ├── contracts/
 │   └── Nexora.sol       # ERC-20 token contract
+├── test/
+│   └── Nexora.test.js   # Contract tests
+├── ignition/modules/
+│   └── Nexora.js        # Deployment module
+├── .github/workflows/
+│   └── test.yml         # CI
+├── hardhat.config.js    # Compiler and network settings
 ├── index.html           # Website
 ├── style.css            # Website styles
 ├── script.js            # UI logic
@@ -245,7 +291,8 @@ Then open the printed local address.
 
 - Built on audited **OpenZeppelin** contracts
 - Minimal surface: one owner-only function (`mint`), always capped by `MAX_SUPPLY`
-- Tested on Sepolia and verified on Blockscout
+- Covered by an automated test suite, run in CI
+- Deployed to Sepolia and verified on Blockscout
 - Independent review required before any mainnet consideration
 
 > [!CAUTION]
