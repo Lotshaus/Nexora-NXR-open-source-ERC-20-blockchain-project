@@ -1,90 +1,72 @@
 <div align="center">
 
-<a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">
-  <img src="./nexora.svg" width="420" alt="Nexora">
+<a href="https://lotshaus.github.io/Nexora-NXR-open-source-ERC-20-blockchain-project/">
+  <img src="./nexora.svg" width="380" alt="Nexora logo">
 </a>
 
-# NEXORA · NXR
+# Nexora · NXR
 
-### Open-source ERC-20 token project on Ethereum Sepolia
-
-Build · Experiment · Learn
+**An open-source ERC-20 token on Ethereum Sepolia — built to learn, test and experiment with Web3.**
 
 <p>
-  <a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">
-    <img src="https://img.shields.io/badge/STATUS-TESTNET-8f6cff?style=for-the-badge&labelColor=171225" alt="Status: testnet">
-  </a>
-  <a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">
-    <img src="https://img.shields.io/badge/NETWORK-SEPOLIA-8f6cff?style=for-the-badge&labelColor=171225" alt="Network: Sepolia">
-  </a>
-  <a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">
-    <img src="https://img.shields.io/badge/OPEN--SOURCE-YES-8f6cff?style=for-the-badge&labelColor=171225" alt="Open source">
-  </a>
-  <a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">
-    <img src="https://img.shields.io/badge/ERC--20-100M%20NXR-8f6cff?style=for-the-badge&labelColor=171225" alt="ERC-20 supply: 100 million NXR">
-  </a>
+  <img src="https://img.shields.io/badge/network-Sepolia-8f6cff?style=for-the-badge&labelColor=171225" alt="Network: Sepolia">
+  <img src="https://img.shields.io/badge/standard-ERC--20-8f6cff?style=for-the-badge&labelColor=171225" alt="Standard: ERC-20">
+  <img src="https://img.shields.io/badge/max%20supply-100M%20NXR-8f6cff?style=for-the-badge&labelColor=171225" alt="Max supply: 100M NXR">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-8f6cff?style=for-the-badge&labelColor=171225" alt="License: MIT"></a>
 </p>
 
 <p>
-  <a href="#about">About</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#tokenomics">Tokenomics</a> ·
-  <a href="#roadmap">Roadmap</a> ·
-  <a href="#contract">Contract</a> ·
-  <a href="#development">Development</a> ·
-  <a href="#security">Security</a>
-</p>
-
-<p>
-  <a href="#documentation">Documentation</a> ·
-  <a href="#contributing">Contributing</a> ·
-  <a href="#license">License</a> ·
-  <a href="#disclaimer">Disclaimer</a>
+  <a href="https://lotshaus.github.io/Nexora-NXR-open-source-ERC-20-blockchain-project/"><b>🌐 Website</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D"><b>🔎 Explorer</b></a>
+  &nbsp;·&nbsp;
+  <a href="./contracts/Nexora.sol"><b>📜 Contract</b></a>
+  &nbsp;·&nbsp;
+  <a href="#roadmap"><b>🗺️ Roadmap</b></a>
+  &nbsp;·&nbsp;
+  <a href="./CONTRIBUTING.md"><b>🤝 Contribute</b></a>
 </p>
 
 </div>
 
-> [!IMPORTANT]
-> **Nexora is currently a Sepolia testnet project.**
->
-> NXR has no intended real-world value, price or investment purpose.
+> [!WARNING]
+> **Testnet only.** NXR lives on the Ethereum Sepolia testnet. It has no price, no real-world value and is not an investment. Never send real funds to the contract.
+
+---
+
+## ✨ Overview
+
+**Nexora (NXR)** is an experimental, fully open-source ERC-20 project. It covers the path from a Solidity contract to a live project website — a hands-on playground for:
+
+`Smart contracts` · `ERC-20` · `Tokenomics` · `Wallet integration` · `Block explorers` · `DApp development`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-## About
-
-**Nexora (NXR)** is an open-source experimental ERC-20 token project built on Ethereum.
-
-The project is focused on learning and experimenting with:
-
-- [ ] Ethereum smart contracts
-- [ ] ERC-20 tokens
-- [ ] Web3 development
-- [ ] Wallet integration
-- [ ] Blockchain explorers
-- [ ] Tokenomics
-- [ ] DApp development
-- [ ] Open-source software development
-
-</td>
-<td width="50%" valign="top">
-
-## Project Snapshot
+### 📊 At a glance
 
 | | |
-|---|---|
-| **Token** | Nexora (NXR) |
-| **Standard** | ERC-20 |
+|:--|:--|
+| **Token** | Nexora (`NXR`) |
+| **Standard** | ERC-20 (OpenZeppelin) |
 | **Network** | Ethereum Sepolia |
 | **Chain ID** | `11155111` |
-| **Initial supply** | 100,000,000 NXR |
-| **Status** | Development testnet |
+| **Decimals** | `18` |
+| **Max supply** | 100,000,000 NXR |
+| **Status** | 🧪 Testnet development |
 
-<br>
+</td>
+<td width="50%" valign="top">
 
-Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
+### 🚀 What's inside
+
+- 🪙 **ERC-20 token** with a hard-capped max supply
+- 🔥 **Burn** — any holder can burn their own NXR
+- 🔐 **Owner mint** — capped by `MAX_SUPPLY`
+- 🌐 **Landing page** with tokenomics and FAQ
+- 📋 **One-click** contract address copy
+- ✅ **Verified** contract on Blockscout
 
 </td>
 </tr>
@@ -92,139 +74,123 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 
 ---
 
-## Features
+## 📜 Contract
 
-<table>
-<tr>
-<td width="33%" valign="top">
+```text
+0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D
+```
 
-### Core
+[![View on Blockscout](https://img.shields.io/badge/View%20on-Blockscout-8f6cff?style=flat-square&labelColor=171225)](https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D)
 
-- [ ] ERC-20 token implementation
-- [x] Fixed initial supply of **100,000,000 NXR**
-- [x] Ethereum Sepolia deployment
-- [ ] Verified smart contract
-- [ ] Open-source repository
+The source in [`contracts/Nexora.sol`](./contracts/Nexora.sol) builds on OpenZeppelin `ERC20` and `Ownable`:
 
-</td>
-<td width="33%" valign="top">
+| Function | Who can call | What it does |
+|:--|:--|:--|
+| `constructor` | deployer | Mints the full `MAX_SUPPLY` to the deployer, who becomes owner |
+| `mint(to, amount)` | owner only | Mints new NXR, but never above `MAX_SUPPLY` |
+| `burn(amount)` | any holder | Burns the caller's own NXR and lowers total supply |
+| ERC-20 standard | anyone | `transfer`, `approve`, `transferFrom`, `balanceOf`, … |
 
-### Product
-
-- [ ] Nexora landing page
-- [ ] Tokenomics documentation
-- [ ] Contract information
-- [ ] Web3 integration roadmap
-
-</td>
-<td width="33%" valign="top">
-
-### Engineering
-
-- [ ] Developer-focused architecture
-- [ ] Open-source software development
-- [ ] Blockchain explorer integration
-- [ ] DApp development direction
-
-</td>
-</tr>
-</table>
+> [!NOTE]
+> Because burning lowers the total supply, the owner can mint again up to `MAX_SUPPLY`. The verified source on Blockscout is the reference for the deployed address.
 
 ---
 
-## Tokenomics
+## 🪙 Tokenomics
 
-| Allocation | Percentage | Amount |
-|:---|---:|---:|
-| Community / Ecosystem | **50%** | **50,000,000 NXR** |
-| Development | **20%** | **20,000,000 NXR** |
-| Treasury | **15%** | **15,000,000 NXR** |
-| Liquidity | **10%** | **10,000,000 NXR** |
-| Reserve | **5%** | **5,000,000 NXR** |
+| Allocation | Share | Amount |
+|:--|--:|--:|
+| 🌍 Community / Ecosystem | **50%** | 50,000,000 NXR |
+| 🛠️ Development | **20%** | 20,000,000 NXR |
+| 🏦 Treasury | **15%** | 15,000,000 NXR |
+| 💧 Liquidity | **10%** | 10,000,000 NXR |
+| 🛡️ Reserve | **5%** | 5,000,000 NXR |
 | **Total** | **100%** | **100,000,000 NXR** |
 
-> **Note:** These are the planned Nexora tokenomics. The current Sepolia deployment is an initial test deployment and currently holds the full initial supply under the deploying address.
+```text
+Community   ██████████████████████████████████████████████████  50%
+Development ████████████████████                                20%
+Treasury    ███████████████                                     15%
+Liquidity   ██████████                                          10%
+Reserve     █████                                                5%
+```
+
+> [!NOTE]
+> This is the **planned** distribution. In the current Sepolia test deployment the full supply is held by the deploying address.
 
 ---
 
-## Roadmap
+<a id="roadmap"></a>
 
-<div align="center">
+## 🗺️ Roadmap
 
-### FROM TESTNET TOKEN → OPEN-SOURCE WEB3 PROJECT
+| Phase | Focus | Status |
+|:--|:--|:--|
+| **01 · Foundation** | Token, branding, deployment, docs | ✅ Done |
+| **02 · Web3** | Website, wallet and live contract data | 🚧 In progress |
+| **03 · Developer** | Tests, CI, developer docs | 📅 Planned |
+| **04 · Ecosystem** | Dashboard, analytics, tools | 📅 Planned |
+| **05 · Future** | Governance, L2, security review | 🔬 Research |
 
-`01 FOUNDATION` ━━━→ `02 WEB3` ━━━→ `03 DEVELOPER` ━━━→ `04 ECOSYSTEM` ━━━→ `05 FUTURE`
-
-</div>
-
-<table>
-<tr>
-<th align="center">01 · FOUNDATION<br><sub>COMPLETED</sub></th>
-<th align="center">02 · WEB3<br><sub>CURRENT</sub></th>
-<th align="center">03 · DEVELOPER<br><sub>PLANNED</sub></th>
-<th align="center">04 · ECOSYSTEM<br><sub>PLANNED</sub></th>
-<th align="center">05 · FUTURE<br><sub>RESEARCH</sub></th>
-</tr>
-<tr>
-<td width="20%" valign="top">
+<details>
+<summary><b>01 · Foundation</b> — ✅ done</summary>
 
 - [x] Nexora branding
-- [x] NXR ERC-20 token
-- [x] Fixed initial supply
+- [x] NXR ERC-20 token with max supply
 - [x] Ethereum Sepolia deployment
 - [x] Contract verification
-- [x] GitHub repository
-- [x] MIT License
-- [x] Security Policy
-- [x] Contributing Guidelines
-- [x] Project README
-- [x] Nexora website
+- [x] GitHub repository, MIT license
+- [x] Security policy and contributing guidelines
+- [x] README and website
 - [x] Initial tokenomics
 
-</td>
-<td width="20%" valign="top">
+</details>
 
-- [ ] Landing page
-- [ ] Contract information
-- [ ] Tokenomics interface
-- [ ] FAQ
-- [ ] Contract address copy
-- [ ] GitHub links
-- [ ] Connect Wallet
-- [ ] MetaMask integration
+<details open>
+<summary><b>02 · Web3</b> — 🚧 in progress</summary>
+
+- [x] Landing page
+- [x] Contract information and tokenomics
+- [x] FAQ
+- [x] Contract address copy
+- [x] GitHub links
+- [ ] Connect Wallet (MetaMask)
 - [ ] Sepolia network detection
-- [ ] Live NXR balance
 - [ ] Wallet address display
+- [ ] Live NXR balance
 - [ ] Live contract data
 - [ ] Transaction links
 
-</td>
-<td width="20%" valign="top">
+</details>
+
+<details>
+<summary><b>03 · Developer</b> — 📅 planned</summary>
 
 - [ ] Smart-contract test suite
 - [ ] Local development environment
-- [ ] Automated contract testing
-- [ ] GitHub Actions CI
+- [ ] GitHub Actions CI with automated tests
 - [ ] Deployment documentation
 - [ ] Contract interaction examples
-- [ ] Developer documentation
-- [ ] API / Web3 integration guide
+- [ ] Developer and Web3 integration guide
 - [ ] Versioned contract releases
 
-</td>
-<td width="20%" valign="top">
+</details>
+
+<details>
+<summary><b>04 · Ecosystem</b> — 📅 planned</summary>
 
 - [ ] Nexora Web3 dashboard
 - [ ] NXR holder interface
 - [ ] Transaction history
-- [ ] Sepolia token analytics
-- [ ] Token holder statistics
+- [ ] Token analytics and holder statistics
 - [ ] Developer tools
 - [ ] Community documentation
 - [ ] Experimental DApp integrations
 
-</td>
-<td width="20%" valign="top">
+</details>
+
+<details>
+<summary><b>05 · Future</b> — 🔬 research</summary>
 
 - [ ] Governance experiments
 - [ ] Advanced smart-contract modules
@@ -234,186 +200,94 @@ Nexora is currently deployed exclusively on the **Ethereum Sepolia testnet**.
 - [ ] Mainnet feasibility research
 - [ ] Legal and compliance research
 
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**Build → Test → Document → Experiment**
-
-</div>
+</details>
 
 ---
 
-## Contract
-
-<table>
-<tr><td><strong>Network</strong></td><td>Ethereum Sepolia</td></tr>
-<tr><td><strong>Chain ID</strong></td><td><code>11155111</code></td></tr>
-<tr><td><strong>Token</strong></td><td>Nexora</td></tr>
-<tr><td><strong>Symbol</strong></td><td>NXR</td></tr>
-<tr><td><strong>Standard</strong></td><td>ERC-20</td></tr>
-<tr><td><strong>Decimals</strong></td><td>18</td></tr>
-<tr><td><strong>Initial Supply</strong></td><td>100,000,000 NXR</td></tr>
-</table>
-
-**Contract**
-
-```text
-0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D
-```
-
-**Explorer**
-
-[View Nexora on Blockscout](https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D)
-
----
-
-## Development
-
-### Technology Stack
+## 🛠️ Development
 
 <p>
-  <img src="https://img.shields.io/badge/Solidity-8f6cff?style=flat-square&logo=solidity&logoColor=white" alt="Solidity">
-  <img src="https://img.shields.io/badge/OpenZeppelin-8f6cff?style=flat-square" alt="OpenZeppelin">
-  <img src="https://img.shields.io/badge/Ethereum-8f6cff?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum">
-  <img src="https://img.shields.io/badge/Sepolia-8f6cff?style=flat-square" alt="Ethereum Sepolia">
-  <img src="https://img.shields.io/badge/JavaScript-8f6cff?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/GitHub%20Pages-8f6cff?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/Solidity-^0.8.20-8f6cff?style=flat-square&logo=solidity&logoColor=white&labelColor=171225" alt="Solidity ^0.8.20">
+  <img src="https://img.shields.io/badge/OpenZeppelin-ERC20%20%2B%20Ownable-8f6cff?style=flat-square&labelColor=171225" alt="OpenZeppelin">
+  <img src="https://img.shields.io/badge/JavaScript-vanilla-8f6cff?style=flat-square&logo=javascript&logoColor=white&labelColor=171225" alt="JavaScript">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-hosted-8f6cff?style=flat-square&logo=github&logoColor=white&labelColor=171225" alt="GitHub Pages">
 </p>
 
-### Repository Structure
+### Run the website locally
+
+The site is plain HTML, CSS and JavaScript — no build step.
+
+```bash
+git clone https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project.git
+cd Nexora-NXR-open-source-ERC-20-blockchain-project
+npx serve .
+```
+
+Then open the printed local address.
+
+### Project structure
 
 ```text
-Nexora-NXR-open-source-ERC-20-blockchain-project/
-│
 ├── contracts/
-│   └── Nexora.sol
-│
-├── index.html
-├── style.css
-├── script.js
-├── nexora.svg
-├── favicon.svg
-├── SECURITY.md
+│   └── Nexora.sol       # ERC-20 token contract
+├── index.html           # Website
+├── style.css            # Website styles
+├── script.js            # UI logic
+├── nexora.svg           # Logo
 ├── CONTRIBUTING.md
-├── README.md
+├── SECURITY.md
 └── LICENSE
 ```
 
 ---
 
-## Security
+## 🔐 Security
 
-Security is an important part of the Nexora development process.
+- Built on audited **OpenZeppelin** contracts
+- Minimal surface: one owner-only function (`mint`), always capped by `MAX_SUPPLY`
+- Tested on Sepolia and verified on Blockscout
+- Independent review required before any mainnet consideration
 
-The project aims to:
+> [!CAUTION]
+> Nexora has **not** been independently audited. Do not treat it as production-ready financial software.
 
-- [ ] Keep the smart contract simple and auditable
-- [ ] Use established OpenZeppelin implementations
-- [ ] Avoid unnecessary privileged functionality
-- [ ] Test contracts on Sepolia before considering further deployment
-- [ ] Verify deployed contracts on blockchain explorers
-- [ ] Document contract changes
-- [ ] Perform security reviews before any potential future mainnet deployment
-
-> Nexora has **not** been independently audited. Do not treat the project as production-ready financial software.
-
-### Reporting a Vulnerability
-
-If you discover a potential security vulnerability, please **do not publicly disclose sensitive details before the issue can be reviewed**.
-
-Create a private security report through the repository's available GitHub security features when available.
+Found a vulnerability? Do not disclose it publicly. Follow [`SECURITY.md`](./SECURITY.md) and use GitHub's private security reporting.
 
 ---
 
-## Documentation
+## 🤝 Contributing
 
-Documentation will cover:
+Ideas, fixes and improvements are welcome.
 
-- [ ] Smart-contract architecture
-- [ ] ERC-20 implementation
-- [ ] Tokenomics
-- [ ] Deployment
-- [x] Contract verification
-- [ ] Web3 integration
-- [ ] Wallet integration
-- [ ] Developer setup
-- [ ] Security considerations
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/my-change`
+3. Commit and test your changes
+4. Open a pull request that explains what changed and why
 
-Documentation will expand as the project develops.
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for details.
 
 ---
 
-## Contributing
+## 📄 License
 
-Contributions, ideas and improvements are welcome.
+Released under the [MIT License](./LICENSE).
 
-Before contributing:
+## ⚠️ Disclaimer
 
-1. Fork the repository.
-2. Create a new branch.
-3. Make your changes.
-4. Test your changes.
-5. Open a pull request.
-6. Explain what was changed and why.
-
-Please keep contributions focused, documented and easy to review.
+Nexora is an experimental educational project deployed only on the Ethereum Sepolia testnet. NXR is not an investment, security, financial product or payment asset, and has no intended monetary value.
 
 ---
-
-## Releases
-
-Project releases will be used to document major Nexora milestones.
-
-Future releases may include:
-
-- [ ] Contract versions
-- [ ] Website versions
-- [ ] Web3 dashboard releases
-- [ ] Developer tooling
-- [ ] Experimental modules
-
----
-
-## License
-
-This project is open source.
-
-See [`LICENSE`](./LICENSE) for the full license text.
-
----
-
-## Disclaimer
-
-Nexora is an experimental educational and development project.
-
-The current deployment exists on the **Ethereum Sepolia testnet**.
-
-NXR is not presented as an investment, security, financial product or real-world payment asset.
-
-The project currently has **no intended real-world monetary value or price**.
-
-Do not send real funds to the Sepolia contract.
-
----
-
-## Links
-
-- [ ] **Repository:** [Nexora on GitHub](https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project)
-- [ ] **Website:** GitHub Pages
-- [ ] **Network:** Ethereum Sepolia
-- [ ] **Contract:** `0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D`
 
 <div align="center">
 
-<br>
+<img src="./nexora.svg" width="120" alt="Nexora">
 
-<strong>NEXORA · NXR</strong>
+**Nexora · NXR** — *Build · Experiment · Learn*
 
-<br>
-
-<sub>Build · Experiment · Learn</sub>
+<sub>
+  <a href="https://lotshaus.github.io/Nexora-NXR-open-source-ERC-20-blockchain-project/">Website</a> ·
+  <a href="https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D">Blockscout</a> ·
+  <a href="https://github.com/Lotshaus/Nexora-NXR-open-source-ERC-20-blockchain-project">GitHub</a>
+</sub>
 
 </div>
