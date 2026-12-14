@@ -16,15 +16,15 @@
 </p>
 
 <p>
-  <a href="https://lotshaus.github.io/Nexora-NXR-open-source-ERC-20-blockchain-project/"><b>🌐 Website</b></a>
+  <a href="https://lotshaus.github.io/Nexora-NXR-open-source-ERC-20-blockchain-project/"><b>Website</b></a>
   &nbsp;·&nbsp;
-  <a href="https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D"><b>🔎 Explorer</b></a>
+  <a href="https://eth-sepolia.blockscout.com/address/0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D"><b>Explorer</b></a>
   &nbsp;·&nbsp;
-  <a href="./contracts/Nexora.sol"><b>📜 Contract</b></a>
+  <a href="./contracts/Nexora.sol"><b>Contract</b></a>
   &nbsp;·&nbsp;
-  <a href="#roadmap"><b>🗺️ Roadmap</b></a>
+  <a href="#roadmap"><b>Roadmap</b></a>
   &nbsp;·&nbsp;
-  <a href="./CONTRIBUTING.md"><b>🤝 Contribute</b></a>
+  <a href="./CONTRIBUTING.md"><b>Contribute</b></a>
 </p>
 
 </div>
@@ -34,7 +34,7 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
 **Nexora (NXR)** is an experimental, fully open-source ERC-20 project. It covers the path from a Solidity contract to a live project website — a hands-on playground for:
 
@@ -44,7 +44,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 📊 At a glance
+### At a glance
 
 | | |
 |:--|:--|
@@ -54,19 +54,19 @@
 | **Chain ID** | `11155111` |
 | **Decimals** | `18` |
 | **Max supply** | 100,000,000 NXR |
-| **Status** | 🧪 Testnet development |
+| **Status** | Testnet development |
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 What's inside
+### What's inside
 
-- 🪙 **ERC-20 token** with a hard-capped max supply
-- 🔥 **Burn** — any holder can burn their own NXR
-- 🔐 **Owner mint** — capped by `MAX_SUPPLY`
-- 🌐 **Landing page** with tokenomics and FAQ
-- 📋 **One-click** contract address copy
-- ✅ **Verified** contract on Blockscout
+- **ERC-20 token** with a hard-capped max supply
+- **Burn** — any holder can burn their own NXR
+- **Owner mint** — capped by `MAX_SUPPLY`
+- **Landing page** with tokenomics and FAQ
+- **One-click** contract address copy
+- **Verified** contract on Blockscout
 
 </td>
 </tr>
@@ -74,7 +74,7 @@
 
 ---
 
-## 📜 Contract
+## Contract
 
 ```text
 0x8B9F2eE3570D0b7d9c607ED6B3Ff13ab00F3638D
@@ -96,15 +96,15 @@ The source in [`contracts/Nexora.sol`](./contracts/Nexora.sol) builds on OpenZep
 
 ---
 
-## 🪙 Tokenomics
+## Tokenomics
 
 | Allocation | Share | Amount |
 |:--|--:|--:|
-| 🌍 Community / Ecosystem | **50%** | 50,000,000 NXR |
-| 🛠️ Development | **20%** | 20,000,000 NXR |
-| 🏦 Treasury | **15%** | 15,000,000 NXR |
-| 💧 Liquidity | **10%** | 10,000,000 NXR |
-| 🛡️ Reserve | **5%** | 5,000,000 NXR |
+| Community / Ecosystem | **50%** | 50,000,000 NXR |
+| Development | **20%** | 20,000,000 NXR |
+| Treasury | **15%** | 15,000,000 NXR |
+| Liquidity | **10%** | 10,000,000 NXR |
+| Reserve | **5%** | 5,000,000 NXR |
 | **Total** | **100%** | **100,000,000 NXR** |
 
 ```text
@@ -122,18 +122,18 @@ Reserve     █████                                                5%
 
 <a id="roadmap"></a>
 
-## 🗺️ Roadmap
+## Roadmap
 
 | Phase | Focus | Status |
 |:--|:--|:--|
-| **01 · Foundation** | Token, branding, deployment, docs | ✅ Done |
-| **02 · Web3** | Website, wallet and live contract data | 🚧 In progress |
-| **03 · Developer** | Tests, CI, developer docs | 📅 Planned |
-| **04 · Ecosystem** | Dashboard, analytics, tools | 📅 Planned |
-| **05 · Future** | Governance, L2, security review | 🔬 Research |
+| **01 · Foundation** | Token, branding, deployment, docs | Done |
+| **02 · Web3** | Website, wallet and live contract data | In progress |
+| **03 · Developer** | Tests, CI, developer docs | Planned |
+| **04 · Ecosystem** | Dashboard, analytics, tools | Planned |
+| **05 · Future** | Governance, L2, security review | Research |
 
 <details>
-<summary><b>01 · Foundation</b> — ✅ done</summary>
+<summary><b>01 · Foundation</b> — done</summary>
 
 - [x] Nexora branding
 - [x] NXR ERC-20 token with max supply
@@ -147,7 +147,7 @@ Reserve     █████                                                5%
 </details>
 
 <details open>
-<summary><b>02 · Web3</b> — 🚧 in progress</summary>
+<summary><b>02 · Web3</b> — in progress</summary>
 
 - [x] Landing page
 - [x] Contract information and tokenomics
@@ -164,7 +164,7 @@ Reserve     █████                                                5%
 </details>
 
 <details>
-<summary><b>03 · Developer</b> — 📅 planned</summary>
+<summary><b>03 · Developer</b> — planned</summary>
 
 - [ ] Smart-contract test suite
 - [ ] Local development environment
@@ -177,7 +177,7 @@ Reserve     █████                                                5%
 </details>
 
 <details>
-<summary><b>04 · Ecosystem</b> — 📅 planned</summary>
+<summary><b>04 · Ecosystem</b> — planned</summary>
 
 - [ ] Nexora Web3 dashboard
 - [ ] NXR holder interface
@@ -190,7 +190,7 @@ Reserve     █████                                                5%
 </details>
 
 <details>
-<summary><b>05 · Future</b> — 🔬 research</summary>
+<summary><b>05 · Future</b> — research</summary>
 
 - [ ] Governance experiments
 - [ ] Advanced smart-contract modules
@@ -204,7 +204,7 @@ Reserve     █████                                                5%
 
 ---
 
-## 🛠️ Development
+## Development
 
 <p>
   <img src="https://img.shields.io/badge/Solidity-^0.8.20-8f6cff?style=flat-square&logo=solidity&logoColor=white&labelColor=171225" alt="Solidity ^0.8.20">
@@ -241,7 +241,7 @@ Then open the printed local address.
 
 ---
 
-## 🔐 Security
+## Security
 
 - Built on audited **OpenZeppelin** contracts
 - Minimal surface: one owner-only function (`mint`), always capped by `MAX_SUPPLY`
@@ -255,7 +255,7 @@ Found a vulnerability? Do not disclose it publicly. Follow [`SECURITY.md`](./SEC
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Ideas, fixes and improvements are welcome.
 
@@ -268,11 +268,11 @@ See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for details.
 
 ---
 
-## 📄 License
+## License
 
 Released under the [MIT License](./LICENSE).
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Nexora is an experimental educational project deployed only on the Ethereum Sepolia testnet. NXR is not an investment, security, financial product or payment asset, and has no intended monetary value.
 
